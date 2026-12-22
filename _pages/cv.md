@@ -18,3 +18,6 @@ You can download a PDF copy of my CV [here](/files/pdf/MarquezCorro CV.pdf).
         <strong><i class="fas fa-fw fa-calendar-alt" aria-hidden="true"></i> Updated:</strong>
         <time datetime="{{ cv.modified_time | date: '%Y-%m-%d' }}">
             {{ cv.modified_time | date: "%B %-d, %Y" }}
+        </time>
+    </p>
+</footer>
